@@ -132,7 +132,7 @@ export default function ValentinesProposal() {
             <h2
               className={`text-5xl font-semibold mb-8 ${playfairDisplay.className}`}
             >
-              Will you be my Valentine?
+              Beulah, will you be my Valentine?
             </h2>
             <Image
               src="/sad_hamster.png"
@@ -175,8 +175,30 @@ export default function ValentinesProposal() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            Thank you for accepting, I love you! 💕
-            <p className="text-sm mt-4">For more information, write me!!! 💌</p>
+            To my dearest Beulah , I love you! 💕
+           <p className="text-lg mt-4 text-center max-w-md mx-auto">
+  Selfishly, I want this life.<br />
+  I want it with you.<br /><br />
+
+  I want slow weekend mornings,<br />
+  wrapped up with you in bed,<br />
+  while the sunlight spills gently across your face.<br /><br />
+
+  I want another summer with you.<br />
+  I want another year watching who we become.<br /><br />
+
+  I want the beautiful parts and the hard ones.<br />
+  If you are hard to love,<br />
+  I will love you harder.<br /><br />
+
+  I want laughter and cries and broken pieces too,<br />
+  and I will choose it all over again with you.<br /><br />
+
+  Thank you for making me happy,<br />
+  for the gifts both seen and unseen,<br />
+  for the moments, the love,<br />
+  for choosing me even when it wasn’t easy.
+</p>
             <Image
               src="/hamster_jumping.gif"
               alt="Hamster Feliz"
